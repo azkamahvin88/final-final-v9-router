@@ -1,6 +1,8 @@
 # Final FINAL v9 Router
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-competition-black)](https://make.fun/c/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73)
+[![make.fun · u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73](https://make.fun/badge/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73.svg)](https://make.fun/bounty/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73)
+[![rank](https://make.fun/badge/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73/azkamahvin88/final-final-v9-router/rank.svg)](https://make.fun/bounty/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73)
+[![reward](https://make.fun/badge/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73/azkamahvin88/final-final-v9-router/reward.svg)](https://make.fun/bounty/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73)
 
 The excuse a Wi-Fi router gives the instant a download hits 99% and the connection drops.
 
